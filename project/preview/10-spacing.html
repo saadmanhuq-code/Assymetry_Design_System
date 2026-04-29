@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 18px 20px; }
+  .row { display: grid; grid-template-columns: 70px auto 1fr; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .row:last-child { border-bottom: 0; }
+  .lbl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.08em; text-transform: uppercase; }
+  .b { background: color-mix(in oklch, var(--surface), var(--accent) 12%); height: 16px; border: 1px solid var(--line); }
+  .v { font-family: var(--f-mono); font-size: 11px; color: var(--ink-2); }
+  .grid8 { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; padding: 8px 0 0; border-top: 1px solid var(--line); margin-top: 6px; }
+  .grid8 div { background: var(--surface-2); height: 22px; border: 1px solid var(--line); }
+  .ttl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; margin: 0 0 6px; }
+</style></head><body>
+  <div class="ttl">Spacing scale (px)</div>
+  <div class="row"><span class="lbl">s-1</span><div class="b" style="width:4px;"></div><span class="v">4 · hairline rhythm</span></div>
+  <div class="row"><span class="lbl">s-3</span><div class="b" style="width:8px;"></div><span class="v">8 · chip / pill internal</span></div>
+  <div class="row"><span class="lbl">s-5</span><div class="b" style="width:12px;"></div><span class="v">12 · row vertical</span></div>
+  <div class="row"><span class="lbl">s-7</span><div class="b" style="width:16px;"></div><span class="v">16 · card padding</span></div>
+  <div class="row"><span class="lbl">s-9</span><div class="b" style="width:20px;"></div><span class="v">20 · section gap</span></div>
+  <div class="row"><span class="lbl">s-11</span><div class="b" style="width:24px;"></div><span class="v">24 · column gutter</span></div>
+  <div class="row"><span class="lbl">s-13</span><div class="b" style="width:32px;"></div><span class="v">32 · large section gap</span></div>
+  <div class="ttl" style="margin-top:14px;">Tape strip · 8 cells, no wrap (density is admission)</div>
+  <div class="grid8"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+</body></html>

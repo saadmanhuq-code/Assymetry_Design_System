@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 18px 20px; }
+  .ttl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; margin: 0 0 10px; }
+  .row { display: grid; grid-template-columns: 70px 1fr 90px 90px 110px; gap: 18px; padding: 12px 14px; border-bottom: 1px solid var(--line); align-items: center; }
+  .row.smart { background: var(--surface); }
+  .row.dumb  { background: color-mix(in oklch, var(--surface), var(--against) 10%); border-left: 4px solid var(--against); padding-left: 10px; }
+  .sym { font-family: var(--f-mono); font-size: 14px; color: var(--ink-0); font-weight: 500; }
+  .lane { font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); margin-top: 2px; letter-spacing: 0.04em; }
+  .reason { color: var(--ink-2); font-family: var(--f-serif); font-size: 13px; line-height: 1.4; }
+  .reason b { color: var(--ink-0); font-weight: 500; }
+  .pnl { font-family: var(--f-mono); font-size: 14px; text-align: right; }
+  .pnl.up { color: var(--for); }
+  .pnl.dn { color: var(--ink-2); }  /* smart loss = neutral */
+  .pnl.bad { color: var(--against); }
+  .grade { font-family: var(--f-mono); font-size: 10px; padding: 4px 7px; border: 1px solid; letter-spacing: 0.06em; text-transform: uppercase; text-align: center; white-space: nowrap; }
+  .grade.held { color: var(--for); border-color: var(--for); }
+  .grade.violated { color: var(--against); border-color: var(--against); }
+  .head { font-family: var(--f-mono); font-size: 9.5px; letter-spacing: 0.10em; text-transform: uppercase; color: var(--ink-4); padding: 8px 14px; border-top: 2px solid var(--ink-0); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 70px 1fr 90px 90px 110px; gap: 18px; }
+  .head .r { text-align: right; }
+</style></head><body>
+  <div class="ttl">The Record · closed reasonings · graded held/violated · separate from P&L</div>
+  <div class="head"><div>Trade</div><div>Reasoning at entry</div><div class="r">P&L</div><div class="r">Info</div><div class="r">Doctrine</div></div>
+  <div class="row smart">
+    <div><div class="sym">VLR</div><div class="lane">T-2602 · L11</div></div>
+    <div class="reason"><b>Crowded-long fade.</b> Coinalyze + funding aligned. T2 hit; coverage caught up exactly as expected.</div>
+    <div class="pnl up">+2.10R</div>
+    <div class="pnl up">+2.10R</div>
+    <div><span class="grade held">HELD</span></div>
+  </div>
+  <div class="row smart">
+    <div><div class="sym">DRIFT</div><div class="lane">T-2604 · L4</div></div>
+    <div class="reason"><b>Smart loss.</b> CT pump faded before Korean session. Witnesses live, sized correct, stop honest. Bought information.</div>
+    <div class="pnl dn">−0.85R</div>
+    <div class="pnl up">+0.10R</div>
+    <div><span class="grade held">HELD</span></div>
+  </div>
+  <div class="row dumb">
+    <div><div class="sym">SUI</div><div class="lane">T-2598 · L8</div></div>
+    <div class="reason"><b>Dumb loss.</b> Sized past lane cap. Stop moved against us at +0.3R drawdown. Held past killswitch. Paid and got nothing.</div>
+    <div class="pnl bad">−1.40R</div>
+    <div class="pnl bad">−1.40R</div>
+    <div><span class="grade violated">VIOLATED</span></div>
+  </div>
+  <div class="row smart" style="border-bottom:0;">
+    <div><div class="sym">WIRE</div><div class="lane">T-2606 · L8</div></div>
+    <div class="reason"><b>Tier-1 ladder climb confirmed.</b> Trimmed 100% on T1 — coverage caught up; stayed within doctrine cap.</div>
+    <div class="pnl up">+1.42R</div>
+    <div class="pnl up">+1.42R</div>
+    <div><span class="grade held">HELD</span></div>
+  </div>
+</body></html>

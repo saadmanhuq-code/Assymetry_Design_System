@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body[data-mode="paper"] { padding: 18px 20px; background: var(--bg); }
+  .ramp { display: grid; grid-template-columns: 90px repeat(5, 1fr); gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .ramp:last-child { border-bottom: 0; }
+  .lbl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; }
+  .ch { height: 36px; border: 1px solid var(--line); display: flex; align-items: flex-end; padding: 4px 6px; }
+  .ch span { font-family: var(--f-mono); font-size: 8.5px; color: var(--ink-0); }
+  .ttl { font-family: var(--f-display); font-style: italic; font-weight: 900; font-size: 22px; color: var(--ink-0); margin: 0 0 10px; }
+</style></head><body data-mode="paper">
+  <div class="ttl">Broadsheet — light mode</div>
+  <div class="ramp">
+    <span class="lbl">Paper</span>
+    <div class="ch" style="background:var(--bg);"><span>bg</span></div>
+    <div class="ch" style="background:var(--bg-2);"><span>bg-2</span></div>
+    <div class="ch" style="background:var(--surface-2);"><span>surface-2</span></div>
+    <div class="ch" style="background:var(--surface); color:var(--ink-1);"><span style="color:inherit;">surface · ink-1</span></div>
+    <div class="ch" style="background:var(--surface); color:var(--ink-3);"><span style="color:inherit;">muted</span></div>
+  </div>
+  <div class="ramp">
+    <span class="lbl">Accents</span>
+    <div class="ch" style="background:var(--surface); color:var(--ink-0); border-color: var(--ink-0);"><span style="color:inherit;">ink-0 rule</span></div>
+    <div class="ch" style="background:var(--surface); color:var(--accent); border-color: var(--accent);"><span style="color:inherit;">accent</span></div>
+    <div class="ch" style="background:var(--surface); color:var(--for); border-color: var(--for);"><span style="color:inherit;">for</span></div>
+    <div class="ch" style="background:var(--surface); color:var(--against); border-color: var(--against);"><span style="color:inherit;">against</span></div>
+    <div class="ch" style="background:var(--surface); color:var(--info); border-color: var(--info);"><span style="color:inherit;">info</span></div>
+  </div>
+  <div style="font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); margin-top:10px; letter-spacing:0.06em;">USE: SHARE EXPORTS · QUIET-EDITION PRINTS · CORRECTIONS LOG.<br/>NEVER FOR LIVE TRADING SURFACES — DARK IS THE DESK MODE.</div>
+</body></html>

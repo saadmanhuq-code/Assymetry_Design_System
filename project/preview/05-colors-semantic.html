@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 18px 20px; }
+  .ramp { display: grid; grid-template-columns: 90px 1fr 1fr 1fr 1fr 1fr; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .ramp:last-child { border-bottom: 0; }
+  .lbl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; }
+  .ch { height: 36px; border: 1px solid var(--line); display: flex; align-items: flex-end; padding: 4px 6px; }
+  .ch span { font-family: var(--f-mono); font-size: 8.5px; }
+</style></head><body>
+
+<div class="ramp">
+  <span class="lbl">Ink</span>
+  <div class="ch" style="background:var(--surface); color:var(--ink-0);"><span>ink-0 · headlines</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--ink-1);"><span>ink-1 · body</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--ink-2);"><span>ink-2 · 2ndary</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--ink-3);"><span>ink-3 · muted</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--ink-4);"><span>ink-4 · kicker</span></div>
+</div>
+
+<div class="ramp">
+  <span class="lbl">Accent</span>
+  <div class="ch" style="background:var(--accent);"><span style="color:#0a0a0a;">accent · STARTER</span></div>
+  <div class="ch" style="background: color-mix(in oklch, var(--surface), var(--accent) 18%); color:var(--accent);"><span>tinted 18%</span></div>
+  <div class="ch" style="background: color-mix(in oklch, var(--surface), var(--accent) 8%); color:var(--accent);"><span>tinted 8%</span></div>
+  <div class="ch" style="background:var(--accent-soft); color:var(--accent);"><span>soft</span></div>
+  <div class="ch" style="background:var(--surface); border-color:var(--accent); color:var(--accent);"><span>border</span></div>
+</div>
+
+<div class="ramp">
+  <span class="lbl">For (live)</span>
+  <div class="ch" style="background:var(--for);"><span style="color:#0a0a0a;">for · doctrine held</span></div>
+  <div class="ch" style="background: color-mix(in oklch, var(--surface), var(--for) 14%); color:var(--for);"><span>tinted</span></div>
+  <div class="ch" style="background:var(--for-soft); color:var(--for);"><span>soft</span></div>
+  <div class="ch" style="background:var(--surface); border-color:var(--for); color:var(--for);"><span>witness · live</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--for); font-family:var(--f-mono); padding:4px 6px;"><span>+1.42R</span></div>
+</div>
+
+<div class="ramp">
+  <span class="lbl">Against</span>
+  <div class="ch" style="background:var(--against);"><span style="color:#0a0a0a;">against · BLOCKED</span></div>
+  <div class="ch" style="background: color-mix(in oklch, var(--surface), var(--against) 12%); color:var(--against);"><span>tinted</span></div>
+  <div class="ch" style="background:var(--against-soft); color:var(--against);"><span>soft</span></div>
+  <div class="ch" style="background:var(--surface); border-color:var(--against); color:var(--against);"><span>witness · dark</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--against);"><span>−0.85R</span></div>
+</div>
+
+<div class="ramp">
+  <span class="lbl">Info</span>
+  <div class="ch" style="background:var(--info);"><span style="color:#0a0a0a;">info · PROOF CHASE</span></div>
+  <div class="ch" style="background: color-mix(in oklch, var(--surface), var(--info) 10%); color:var(--info);"><span>tinted</span></div>
+  <div class="ch" style="background:var(--info-soft); color:var(--info);"><span>soft</span></div>
+  <div class="ch" style="background:var(--surface); border-color:var(--info); color:var(--info);"><span>quota-blocked</span></div>
+  <div class="ch" style="background:var(--surface); color:var(--info);"><span>WAIT</span></div>
+</div>
+
+</body></html>

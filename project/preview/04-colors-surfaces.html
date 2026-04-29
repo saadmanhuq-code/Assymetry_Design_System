@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 18px 20px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+  .sw { aspect-ratio: 1.6 / 1; border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: flex-end; padding: 8px 10px; }
+  .nm { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-0); letter-spacing: 0.06em; text-transform: uppercase; }
+  .vl { font-family: var(--f-mono); font-size: 9px; color: var(--ink-2); margin-top: 2px; }
+  .ttl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; margin: 0 0 8px; }
+</style></head><body>
+  <div class="ttl">Surfaces · warm dark, hue 80°</div>
+  <div class="grid">
+    <div class="sw" style="background: var(--bg);"><span class="nm">bg</span><span class="vl">L 0.18</span></div>
+    <div class="sw" style="background: var(--bg-2);"><span class="nm">bg-2</span><span class="vl">L 0.21</span></div>
+    <div class="sw" style="background: var(--bg-3);"><span class="nm">bg-3</span><span class="vl">L 0.24</span></div>
+    <div class="sw" style="background: var(--surface);"><span class="nm">surface</span><span class="vl">L 0.20</span></div>
+    <div class="sw" style="background: var(--surface-2);"><span class="nm">surface-2</span><span class="vl">L 0.23</span></div>
+  </div>
+  <div class="ttl" style="margin-top:14px;">Hairlines</div>
+  <div class="grid">
+    <div class="sw" style="background: var(--surface); border-color: var(--line);"><span class="nm">line</span><span class="vl">L 0.32</span></div>
+    <div class="sw" style="background: var(--surface); border-color: var(--line-2);"><span class="nm">line-2</span><span class="vl">L 0.40</span></div>
+    <div class="sw" style="background: var(--surface); border-color: var(--line-3);"><span class="nm">line-3</span><span class="vl">L 0.50</span></div>
+    <div class="sw" style="background: var(--surface); border: 1px solid var(--ink-0);"><span class="nm">ink-0 rule</span><span class="vl">2px broadsheet</span></div>
+    <div class="sw" style="background: var(--surface);"><span class="nm">— sharp 0r</span><span class="vl">all surfaces</span></div>
+  </div>
+</body></html>

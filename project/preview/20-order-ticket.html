@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 18px 20px; }
+  .ttl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; margin: 0 0 10px; }
+  .ticket { padding: 14px 16px; border: 1px solid var(--accent); background: color-mix(in oklch, var(--surface), var(--accent) 6%); }
+  .head { display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+  .head h3 { font-family: var(--f-serif); font-weight: 300; font-size: 22px; color: var(--ink-0); margin: 0; }
+  .head .post { font-family: var(--f-mono); font-size: 10px; padding: 4px 8px; border: 1px solid var(--for); color: var(--for); letter-spacing: 0.06em; text-transform: uppercase; }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .cell .k { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; }
+  .cell .v { font-family: var(--f-mono); font-size: 16px; color: var(--ink-0); margin-top: 4px; font-weight: 500; }
+  .cell .s { font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); margin-top: 2px; }
+  .stops { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0; margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .stops > div { padding-right: 14px; border-right: 1px solid var(--line); }
+  .stops > div:last-child { border-right: 0; padding-right: 0; padding-left: 14px; }
+  .stops .k { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; }
+  .stops .v { font-family: var(--f-mono); font-size: 14px; margin-top: 4px; }
+  .stops .stop .v { color: var(--against); }
+  .stops .t1 .v { color: var(--accent); }
+  .stops .t2 .v { color: var(--for); }
+  .actions { display: flex; gap: 8px; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--line); }
+  .btn { font-family: var(--f-mono); font-size: 11px; padding: 8px 14px; background: var(--ink-0); color: var(--bg); border: 0; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--ink-1); border: 1px solid var(--line); }
+</style></head><body>
+  <div class="ttl">Order ticket · every dossier produces an executable order</div>
+  <div class="ticket">
+    <div class="head">
+      <h3>PNDLE · 0.0341 · Aerodrome v3</h3>
+      <span class="post">HARD ATTACK · 1.5R</span>
+    </div>
+    <div class="grid">
+      <div class="cell"><div class="k">USD size</div><div class="v">$1,875</div><div class="s">at 0.5% / R · equity $250k</div></div>
+      <div class="cell"><div class="k">Quantity</div><div class="v">54,985</div><div class="s">PNDLE</div></div>
+      <div class="cell"><div class="k">Risk</div><div class="v">−5.6%</div><div class="s">to stop</div></div>
+      <div class="cell"><div class="k">Lane cap</div><div class="v">0.85 / 1.5R</div><div class="s">L6 · 73% used</div></div>
+    </div>
+    <div class="stops">
+      <div class="stop"><div class="k">Stop · honest</div><div class="v">0.0298</div></div>
+      <div class="t1"><div class="k">Target 1</div><div class="v">0.0408 +1R</div></div>
+      <div class="t2"><div class="k">Target 2</div><div class="v">0.0540 +2.5R</div></div>
+    </div>
+    <div class="actions">
+      <button class="btn">Sign + send</button>
+      <button class="btn ghost">Save as draft</button>
+      <button class="btn ghost">Refuse</button>
+    </div>
+  </div>
+</body></html>

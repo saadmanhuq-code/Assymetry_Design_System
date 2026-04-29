@@ -1,0 +1,333 @@
+/* ============================================================
+   ASSYMETRY · DESIGN TOKENS
+   Warm-dark editorial decision desk. Newspaper × terminal.
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=JetBrains+Mono:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap");
+
+:root {
+  color-scheme: dark;
+
+  /* ─── Type families ───
+     Display:  Bodoni Moda — high-contrast didone, sharp editorial.
+     Serif:    Newsreader  — warm, optical-sized reading face.
+     Mono:     JetBrains Mono — terminal voice, distinctive cuts.
+     Accent:   Fraunces    — variable serif used for italic flourish.
+     Sans:     Archivo     — kicker / small-caps fallback. */
+  --f-serif:       "Newsreader", ui-serif, Georgia, serif;
+  --f-display:     "Bodoni Moda", "Newsreader", Georgia, serif;
+  --f-accent:      "Fraunces", "Newsreader", Georgia, serif;
+  --f-mono:        "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --f-plex-mono:   "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --f-plex-serif:  "Newsreader", "Source Serif Pro", Georgia, serif;
+  --f-sans:        "Archivo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ─── Backgrounds (warm dark) ─── */
+  --bg:        oklch(0.18 0.006 80);
+  --bg-2:      oklch(0.21 0.007 80);
+  --bg-3:      oklch(0.24 0.008 80);
+  --surface:   oklch(0.20 0.007 80);
+  --surface-2: oklch(0.23 0.008 80);
+
+  /* ─── Hairlines ─── */
+  --line:    oklch(0.32 0.01 80);
+  --line-2:  oklch(0.40 0.012 80);
+  --line-3:  oklch(0.50 0.012 80);
+
+  /* ─── Ink (warm cream) ─── */
+  --ink-0: oklch(0.94 0.012 85); /* headlines, conviction names */
+  --ink-1: oklch(0.84 0.012 85); /* body */
+  --ink-2: oklch(0.68 0.012 85); /* secondary */
+  --ink-3: oklch(0.52 0.010 85); /* muted */
+  --ink-4: oklch(0.40 0.008 85); /* kicker labels */
+
+  /* ─── Semantic accents (only three; no fourth for variety) ─── */
+  --accent:        oklch(0.78 0.08  75);  /* soft amber — STARTER, focus, editor */
+  --accent-soft:   oklch(0.32 0.04  75);
+  --for:           oklch(0.72 0.07 155);  /* restrained green — witness live, doctrine held */
+  --for-soft:      oklch(0.28 0.03 155);
+  --against:       oklch(0.68 0.09  25);  /* oxblood — hard block, dumb loss, kill */
+  --against-soft:  oklch(0.28 0.04  25);
+  --info:          oklch(0.72 0.06 215);  /* cool blue — proof chase, wait */
+  --info-soft:     oklch(0.28 0.035 215);
+
+  /* ─── Spacing scale ─── */
+  --s-1:  4px;
+  --s-2:  6px;
+  --s-3:  8px;
+  --s-4:  10px;
+  --s-5:  12px;
+  --s-6:  14px;
+  --s-7:  16px;
+  --s-8:  18px;
+  --s-9:  20px;
+  --s-10: 22px;
+  --s-11: 24px;
+  --s-12: 28px;
+  --s-13: 32px;
+  --s-14: 40px;
+
+  /* ─── Page rhythm ─── */
+  --page-max: 1480px;
+  --page-pad: clamp(18px, 3.5vw, 58px);
+
+  /* ─── Radii (sharp by doctrine) ─── */
+  --r-0:  0px;     /* default — cards, tables, pills */
+  --r-1:  3px;     /* d2 broadsheet chips only */
+  --r-2:  8px;     /* legacy refresh button only */
+  --r-pill: 999px; /* never used on tradeable surfaces; reserved for status dots */
+
+  /* ─── Hairline shadow accents (NOT drop shadows) ─── */
+  --inset-accent: inset 2px 0 0 var(--accent);
+  --inset-for:    inset 2px 0 0 var(--for);
+  --inset-against:inset 2px 0 0 var(--against);
+  --drawer-shadow: -8px 0 24px rgba(0,0,0,0.08);
+
+  /* ─── Type primitives ─── */
+  --t-kicker-size:    9.5px;
+  --t-kicker-track:   0.10em;
+  --t-mono-num:       11.5px;
+  --t-body:           14.5px;
+  --t-body-large:     17px;
+  --t-h-eyebrow:      10.5px;
+
+  /* ─── Posture color map ─── */
+  --p-hard-attack: var(--for);
+  --p-attack:      var(--for);
+  --p-starter:     var(--accent);
+  --p-watch:       var(--ink-3);
+  --p-quiet:       var(--ink-3);
+  --p-blocked:     var(--against);
+  --p-proof-chase: var(--info);
+}
+
+/* ─── LIGHT (Broadsheet) — used for share/print/Quiet Edition prints ─── */
+[data-mode="paper"] {
+  color-scheme: light;
+  --bg:        oklch(0.97 0.005 85);
+  --bg-2:      oklch(0.94 0.006 85);
+  --bg-3:      oklch(0.92 0.014 90);
+  --surface:   oklch(0.97 0.005 85);
+  --surface-2: oklch(0.94 0.006 85);
+  --line:      oklch(0.82 0.008 85);
+  --line-2:    oklch(0.70 0.008 85);
+  --line-3:    oklch(0.55 0.012 80);
+  --ink-0:     oklch(0.16 0.010 60);
+  --ink-1:     oklch(0.28 0.012 60);
+  --ink-2:     oklch(0.45 0.012 60);
+  --ink-3:     oklch(0.58 0.010 60);
+  --ink-4:     oklch(0.62 0.008 60);
+  --accent:    oklch(0.42 0.18  30);
+  --for:       oklch(0.40 0.13 145);
+  --against:   oklch(0.45 0.20  25);
+  --info:      oklch(0.42 0.14 240);
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+* { box-sizing: border-box; }
+html, body { background: var(--bg); margin: 0; padding: 0; }
+body {
+  color: var(--ink-1);
+  font-family: var(--f-serif);
+  font-feature-settings: "ss01", "ss02";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+
+/* ============================================================
+   SEMANTIC TYPE
+   ============================================================ */
+
+/* Wordmark — the publication mark. Bodoni Moda italic 900. */
+.t-wordmark {
+  font-family: var(--f-display);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  color: var(--ink-0);
+  font-variation-settings: "opsz" 96;
+}
+.t-wordmark.sm { font-size: 27px; letter-spacing: -0.03em; }
+.t-wordmark.tape { font-family: var(--f-serif); font-style: normal; font-weight: 300; font-size: 27px; letter-spacing: 0; font-variation-settings: "opsz" 36; }
+
+/* Headlines — Newsreader, optical-sized. Tight leading, near-zero tracking. */
+h1, .t-h1 {
+  font-family: var(--f-serif);
+  font-weight: 400;
+  font-size: clamp(36px, 5vw, 66px);
+  line-height: 0.98;
+  letter-spacing: -0.012em;
+  color: var(--ink-0);
+  margin: 0;
+  font-variation-settings: "opsz" 60;
+}
+h2, .t-h2 {
+  font-family: var(--f-serif);
+  font-weight: 500;
+  font-size: clamp(24px, 2.8vw, 40px);
+  line-height: 1.05;
+  letter-spacing: -0.008em;
+  color: var(--ink-0);
+  margin: 0;
+  font-variation-settings: "opsz" 48;
+}
+h3, .t-h3 {
+  font-family: var(--f-serif);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+  color: var(--ink-0);
+  margin: 0;
+  font-variation-settings: "opsz" 30;
+}
+h4, .t-h4 {
+  font-family: var(--f-serif);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.25;
+  color: var(--ink-0);
+  margin: 0;
+  font-variation-settings: "opsz" 18;
+}
+
+/* Display (Bodoni Moda) — for masthead, big editorial moments. */
+.t-display {
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--ink-0);
+  font-variation-settings: "opsz" 96;
+}
+.t-display.italic { font-style: italic; font-weight: 900; letter-spacing: -0.035em; }
+
+/* Lede — the editor's opening line. Fraunces italic for distinct voice. */
+.t-lede {
+  font-family: var(--f-accent);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.32;
+  color: var(--ink-1);
+  max-width: 68ch;
+  font-variation-settings: "opsz" 144, "SOFT" 50;
+}
+
+/* Body — long-form serif. Newsreader at reading size. */
+.t-body {
+  font-family: var(--f-serif);
+  font-weight: 400;
+  font-size: var(--t-body);
+  line-height: 1.55;
+  color: var(--ink-1);
+  font-variation-settings: "opsz" 16;
+}
+.t-body-lg {
+  font-family: var(--f-serif);
+  font-size: var(--t-body-large);
+  line-height: 1.5;
+  color: var(--ink-1);
+}
+
+/* Pull quote — Fraunces italic, swashy. */
+.t-pull {
+  font-family: var(--f-accent);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.3;
+  color: var(--ink-0);
+  padding: 12px 0;
+  border-top: 1px solid var(--ink-0);
+  border-bottom: 1px solid var(--ink-0);
+  font-variation-settings: "opsz" 144, "SOFT" 100;
+}
+
+/* Kicker — the omnipresent eyebrow label. JetBrains Mono, uppercase, tracked. */
+.t-kicker {
+  font-family: var(--f-mono);
+  font-size: var(--t-kicker-size);
+  letter-spacing: var(--t-kicker-track);
+  text-transform: uppercase;
+  color: var(--ink-4);
+  font-feature-settings: "zero";
+}
+.t-kicker.lg { font-size: 11px; }
+.t-kicker.accent { color: var(--accent); }
+.t-kicker.for    { color: var(--for); }
+.t-kicker.against{ color: var(--against); }
+
+/* Mono — every number, ticker, witness, lane code */
+.t-mono     { font-family: var(--f-mono); font-size: var(--t-mono-num); color: var(--ink-1); }
+.t-mono.lg  { font-size: 14px; }
+.t-mono.xl  { font-size: 18px; color: var(--ink-0); font-weight: 500; }
+.t-mono.xxl { font-size: 26px; color: var(--ink-0); font-weight: 500; }
+
+/* Caption / footnote */
+.t-cap {
+  font-family: var(--f-mono);
+  font-size: 10px;
+  color: var(--ink-3);
+  letter-spacing: 0.06em;
+}
+
+/* Code (rare; reserved for tickets, IDs) */
+code, .t-code {
+  font-family: var(--f-mono);
+  font-size: 12px;
+  background: color-mix(in oklch, var(--surface), var(--accent) 6%);
+  color: var(--ink-0);
+  padding: 1px 6px;
+}
+
+/* ============================================================
+   POSTURE PILL  (component-grade primitive)
+   ============================================================ */
+.posture {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border: 1px solid currentColor;
+  font-family: var(--f-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.posture.p-hard-attack,
+.posture.p-attack       { color: var(--for); }
+.posture.p-starter      { color: var(--accent); }
+.posture.p-watch,
+.posture.p-quiet        { color: var(--ink-3); }
+.posture.p-blocked      { color: var(--against); }
+.posture.p-proof-chase  { color: var(--info); }
+
+/* Witness chip */
+.witness {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  font-family: var(--f-mono);
+  font-size: 10px;
+  color: var(--ink-2);
+  letter-spacing: 0.04em;
+}
+.witness.live          { color: var(--for);     border-color: var(--for-soft); }
+.witness.quota-blocked { color: var(--accent);  border-color: var(--accent-soft); }
+.witness.auth-failed,
+.witness.dark          { color: var(--against); border-color: var(--against-soft); }
+
+/* Severity stripes — load-bearing, NOT decorative */
+.sev-block { border-left: 4px solid var(--against); background: color-mix(in oklch, var(--surface), var(--against) 8%); }
+.sev-cap   { border-left: 4px solid var(--accent);  background: color-mix(in oklch, var(--surface), var(--accent)  8%); }
+.sev-wait  { border-left: 4px solid var(--info);    background: color-mix(in oklch, var(--surface), var(--info)    6%); }
+.sev-ok    { border-left: 4px solid var(--for);     background: color-mix(in oklch, var(--surface), var(--for)     6%); }

@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { padding: 18px 20px; }
+  .ttl { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; margin: 0 0 10px; }
+  .disc { display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 24px; padding: 16px 18px; background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); align-items: center; }
+  .stat .k { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-4); letter-spacing: 0.10em; text-transform: uppercase; }
+  .stat .v { font-family: var(--f-serif); font-weight: 300; font-size: 28px; color: var(--ink-0); margin-top: 2px; line-height: 1; }
+  .stat .v small { font-family: var(--f-mono); font-size: 11px; color: var(--ink-3); margin-left: 8px; }
+  .bars { display: flex; gap: 4px; align-items: end; height: 56px; padding: 0 4px; border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
+  .bars .day { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .bars .bar { width: 100%; }
+  .bars .bar.smart { background: var(--for); }
+  .bars .bar.dumb { background: var(--against); }
+  .bars .lbl { font-family: var(--f-mono); font-size: 8.5px; color: var(--ink-3); margin-top: 2px; }
+  .legend { font-family: var(--f-mono); font-size: 9.5px; color: var(--ink-3); letter-spacing: 0.06em; line-height: 1.7; }
+  .sw { display:inline-block; width:10px; height:10px; vertical-align:middle; margin-right:6px; }
+</style></head><body>
+  <div class="ttl">Discipline Line · the number that measures the desk · NOT P&L</div>
+  <div class="disc">
+    <div class="stat">
+      <div class="k">Today's grade</div>
+      <div class="v">86%<small>discipline</small></div>
+      <div class="k" style="margin-top:8px;">7 closed · 6 clean · 1 violated</div>
+    </div>
+    <div>
+      <div class="ttl" style="margin:0 0 4px;">Last 7 sessions</div>
+      <div class="bars">
+        <div class="day"><div class="bar smart" style="height:32px;"></div><div class="bar dumb" style="height:6px;"></div><div class="lbl">22</div></div>
+        <div class="day"><div class="bar smart" style="height:38px;"></div><div class="lbl">23</div></div>
+        <div class="day"><div class="bar smart" style="height:24px;"></div><div class="bar dumb" style="height:8px;"></div><div class="lbl">24</div></div>
+        <div class="day"><div class="bar smart" style="height:42px;"></div><div class="lbl">25</div></div>
+        <div class="day"><div class="bar smart" style="height:18px;"></div><div class="lbl">26</div></div>
+        <div class="day"><div class="bar smart" style="height:46px;"></div><div class="lbl">27</div></div>
+        <div class="day" style="background: color-mix(in oklch, var(--surface), var(--accent) 8%);"><div class="bar smart" style="height:34px;"></div><div class="bar dumb" style="height:4px;"></div><div class="lbl" style="color:var(--ink-0);">28</div></div>
+      </div>
+      <div class="legend" style="margin-top: 8px;">7-day · 28 smart · 2 dumb · adherence <b style="color:var(--for);">94%</b></div>
+    </div>
+    <div class="legend">
+      <div><span class="sw" style="background:var(--for);"></span>SMART refusal honored · plan held · stop honest</div>
+      <div><span class="sw" style="background:var(--against);"></span>DUMB override · late entry · forced trade</div>
+    </div>
+  </div>
+</body></html>
